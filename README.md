@@ -150,7 +150,6 @@ Exécuter toutes les cellules régénère les graphiques dans `figures/` et le f
 
 La maladie n'est pas rare dans cet échantillon : **268 patientes sur 768 sont diabétiques, soit 34,9 %** (environ une sur trois). Les deux groupes sont assez équilibrés pour être comparés directement.
 
-![Répartition du diagnostic dans l'échantillon](figures/01_repartition.png)
 *Figure 1 — Répartition du diagnostic dans l'échantillon (768 patientes).* · [voir le fichier](figures/01_repartition.png)
 
 ### Valeurs suspectes : des zéros impossibles
