@@ -164,7 +164,6 @@ Aucune valeur manquante n'est déclarée dans le fichier. Pourtant, de nombreuse
 | `BMI` | 11 | 1,4 % |
 | `Glucose` | 5 | 0,7 % |
 
-![Part de valeurs égales à 0 par variable](figures/02_zeros.png)
 *Figure 2 — Part de valeurs égales à 0 par variable.* · [voir le fichier](figures/02_zeros.png)
 
 ---
@@ -206,7 +205,6 @@ Toutes les variables sont plus élevées chez les diabétiques, et les tests de 
 | Hérédité (DPF) | 0,43 | 0,55 | +28 % | 0,17 |
 | Pression artérielle | 70,9 | 75,1 | +6 % | 0,17 |
 
-![Distribution des huit variables selon le diagnostic](figures/03_comparaison.png)
 *Figure 3 — Distribution des huit variables selon le diagnostic.* · [voir le fichier](figures/03_comparaison.png)
 
 - Le **glucose** se détache nettement : 142 en moyenne chez les diabétiques contre 111, avec très peu de chevauchement entre les boîtes.
@@ -215,10 +213,8 @@ Toutes les variables sont plus élevées chez les diabétiques, et les tests de 
 - L'insuline et le pli cutané étant en grande partie reconstitués, on ne leur accorde pas un poids fort.
 - Les grossesses ont le plus grand écart relatif (+48 %) mais sont étroitement liées à l'âge (corrélation de 0,54) : ce n'est probablement pas un facteur indépendant.
 
-![Corrélation de chaque variable avec le diagnostic](figures/04_correlations.png)
 *Figure 4 — Corrélation de chaque variable avec le diagnostic : le glucose domine (0,49), devant l'IMC (0,31) et l'âge (0,24).* · [voir le fichier](figures/04_correlations.png)
 
-![Matrice de corrélation](figures/04b_matrice_correlation.png)
 *Figure 4 bis — Matrice de corrélation entre toutes les variables.* · [voir le fichier](figures/04b_matrice_correlation.png)
 
 ### 7.2 L'âge : un risque qui s'envole après 30 ans
@@ -231,7 +227,6 @@ Toutes les variables sont plus élevées chez les diabétiques, et les tests de 
 | 51-60 | 54 | 31 | 57,4 % |
 | 60+ | 27 | 7 | 25,9 % *(non interprétable)* |
 
-![Taux de diabète par tranche d'âge](figures/05_age.png)
 *Figure 5 — Taux de diabète par tranche d'âge.* · [voir le fichier](figures/05_age.png)
 
 - Le taux passe de 21,6 % chez les 21-30 ans à 48,4 % chez les 31-40 ans, puis se stabilise autour de 57 % entre 41 et 60 ans : **le risque plus que double dès la trentaine**.
@@ -256,7 +251,6 @@ Le risque augmente très régulièrement avec le glucose et avec l'IMC.
 | 25-30 (surpoids) | 24,4 % |
 | ≥ 30 (obésité) | 45,6 % |
 
-![Taux de diabète selon le glucose et l'IMC](figures/06_profils.png)
 *Figure 6 — Taux de diabète selon le niveau de glucose et la classe d'IMC.* · [voir le fichier](figures/06_profils.png)
 
 ---
@@ -274,7 +268,6 @@ Le risque augmente très régulièrement avec le glucose et avec l'IMC.
 | Glucose ≥ 126 **et** IMC ≥ 30 | 217 | 70,0 % | 56,7 % |
 | Glucose ≥ 126 **et** IMC ≥ 30 **et** âge ≥ 30 | 134 | **76,1 %** | 38,1 % |
 
-![Taux de diabète selon les critères cumulés](figures/07_profils_cibles.png)
 *Figure 7 — Taux de diabète selon les critères cumulés.* · [voir le fichier](figures/07_profils_cibles.png)
 
 Il existe un **compromis classique entre couverture et précision** : un critère large comme IMC ≥ 30 repère 82,5 % des diabétiques mais mobilise 483 femmes dont plus de la moitié ne sont pas diabétiques. À l'inverse, cumuler glucose, IMC et âge atteint 76 % de précision, au prix de ne repérer que 38 % des diabétiques.
