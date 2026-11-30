@@ -108,7 +108,7 @@ diabetes-risk-factors-pima/
 
 ```bash
 # 1. Cloner le dépôt
-git clone https://github.com/ouissambouyala25-cyber/diabetes-risk-factors-pima.git
+git clone https://github.com/ouissambouyala25-cyber/diabetes-risk-factors-pima_.git
 cd diabetes-risk-factors-pima
 
 # 2. (Recommandé) créer un environnement virtuel
